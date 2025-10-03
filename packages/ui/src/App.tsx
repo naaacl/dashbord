@@ -44,7 +44,7 @@ const testData = [
 ]
 
 function App() {
-  const [modalOpen, setModalOpen] = useState(false);
+  const [modalOpen, setModalOpen] = useState(true);
   return (
     <div className="m-full flex justify-center h-screen bg-gray-100">
       <Modal open={modalOpen} onOpenChange={setModalOpen} />
